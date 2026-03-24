@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a"/>
+      <stop offset="100%" style="stop-color:#1e293b"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="320" rx="12" fill="url(#bg)"/>
+
+  <!-- Row 1: Traditional -->
+  <text x="40" y="45" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#64748b">IN TRADITIONAL DEVELOPMENT:</text>
+
+  <g transform="translate(40, 60)">
+    <rect width="120" height="36" rx="6" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+    <text x="60" y="23" font-family="system-ui, sans-serif" font-size="13" fill="#94a3b8" text-anchor="middle">Developer</text>
+  </g>
+  <text x="185" y="83" font-family="system-ui, sans-serif" font-size="16" fill="#475569">→</text>
+  <g transform="translate(210, 60)">
+    <rect width="80" height="36" rx="6" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+    <text x="40" y="23" font-family="system-ui, sans-serif" font-size="13" fill="#94a3b8" text-anchor="middle">IDE</text>
+  </g>
+  <text x="315" y="83" font-family="system-ui, sans-serif" font-size="16" fill="#475569">→</text>
+  <g transform="translate(340, 60)">
+    <rect width="80" height="36" rx="6" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+    <text x="40" y="23" font-family="system-ui, sans-serif" font-size="13" fill="#94a3b8" text-anchor="middle">Code</text>
+  </g>
+  <text x="445" y="83" font-family="system-ui, sans-serif" font-size="16" fill="#475569">→</text>
+  <g transform="translate(470, 60)">
+    <rect width="100" height="36" rx="6" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+    <text x="50" y="23" font-family="system-ui, sans-serif" font-size="13" fill="#94a3b8" text-anchor="middle">Compiler</text>
+  </g>
+  <text x="595" y="83" font-family="system-ui, sans-serif" font-size="16" fill="#475569">→</text>
+  <g transform="translate(620, 60)">
+    <rect width="100" height="36" rx="6" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+    <text x="50" y="23" font-family="system-ui, sans-serif" font-size="13" fill="#94a3b8" text-anchor="middle">System</text>
+  </g>
+
+  <!-- Row 2: Autocomplete -->
+  <text x="40" y="135" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#3b82f6">WITH AUTOCOMPLETE:</text>
+
+  <g transform="translate(40, 150)">
+    <rect width="120" height="36" rx="6" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+    <text x="60" y="23" font-family="system-ui, sans-serif" font-size="13" fill="#94a3b8" text-anchor="middle">Developer</text>
+  </g>
+  <text x="185" y="173" font-family="system-ui, sans-serif" font-size="16" fill="#475569">→</text>
+  <g transform="translate(210, 150)">
+    <rect width="120" height="36" rx="6" fill="#1e293b" stroke="#3b82f6" stroke-width="1.5"/>
+    <text x="60" y="23" font-family="system-ui, sans-serif" font-size="13" fill="#3b82f6" text-anchor="middle">IDE + AI</text>
+  </g>
+  <text x="355" y="173" font-family="system-ui, sans-serif" font-size="16" fill="#475569">→</text>
+  <g transform="translate(380, 150)">
+    <rect width="80" height="36" rx="6" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+    <text x="40" y="23" font-family="system-ui, sans-serif" font-size="13" fill="#94a3b8" text-anchor="middle">Code</text>
+  </g>
+  <text x="485" y="173" font-family="system-ui, sans-serif" font-size="16" fill="#475569">→</text>
+  <g transform="translate(510, 150)">
+    <rect width="100" height="36" rx="6" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+    <text x="50" y="23" font-family="system-ui, sans-serif" font-size="13" fill="#94a3b8" text-anchor="middle">Compiler</text>
+  </g>
+  <text x="635" y="173" font-family="system-ui, sans-serif" font-size="16" fill="#475569">→</text>
+  <g transform="translate(660, 150)">
+    <rect width="100" height="36" rx="6" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+    <text x="50" y="23" font-family="system-ui, sans-serif" font-size="13" fill="#94a3b8" text-anchor="middle">System</text>
+  </g>
+
+  <!-- Row 3: Delegation -->
+  <text x="40" y="225" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#10b981">WITH DELEGATION:</text>
+
+  <g transform="translate(40, 240)">
+    <rect width="120" height="36" rx="6" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+    <text x="60" y="23" font-family="system-ui, sans-serif" font-size="13" fill="#94a3b8" text-anchor="middle">Developer</text>
+  </g>
+  <text x="185" y="263" font-family="system-ui, sans-serif" font-size="16" fill="#475569">→</text>
+  <g transform="translate(210, 240)">
+    <rect width="90" height="36" rx="6" fill="#1e293b" stroke="#10b981" stroke-width="1.5"/>
+    <text x="45" y="23" font-family="system-ui, sans-serif" font-size="13" fill="#10b981" text-anchor="middle">Intent</text>
+  </g>
+  <text x="325" y="263" font-family="system-ui, sans-serif" font-size="16" fill="#475569">→</text>
+  <g transform="translate(350, 240)">
+    <rect width="120" height="36" rx="6" fill="#10b981" fill-opacity="0.15" stroke="#10b981" stroke-width="1.5"/>
+    <text x="60" y="23" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#10b981" text-anchor="middle">AI Agent</text>
+  </g>
+  <text x="495" y="263" font-family="system-ui, sans-serif" font-size="16" fill="#475569">→</text>
+  <g transform="translate(520, 240)">
+    <rect width="170" height="36" rx="6" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+    <text x="85" y="23" font-family="system-ui, sans-serif" font-size="13" fill="#94a3b8" text-anchor="middle">Code + Tests + PR</text>
+  </g>
+  <text x="715" y="263" font-family="system-ui, sans-serif" font-size="16" fill="#475569">→</text>
+  <g transform="translate(740, 240)">
+    <rect width="100" height="36" rx="6" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+    <text x="50" y="23" font-family="system-ui, sans-serif" font-size="13" fill="#94a3b8" text-anchor="middle">System</text>
+  </g>
+
+  <!-- Footer -->
+  <text x="860" y="310" font-family="system-ui, sans-serif" font-size="10" fill="#334155" text-anchor="end">Cobus Greyling</text>
+</svg>

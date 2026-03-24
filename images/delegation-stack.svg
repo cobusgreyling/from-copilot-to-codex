@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a"/>
+      <stop offset="100%" style="stop-color:#1e293b"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="380" rx="12" fill="url(#bg)"/>
+
+  <text x="450" y="38" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="700" fill="#f8fafc" text-anchor="middle">FROM COPILOT TO CODEX</text>
+
+  <!-- Level 0 -->
+  <rect x="40" y="60" width="820" height="42" rx="6" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="60" y="86" font-family="monospace" font-size="13" font-weight="700" fill="#64748b">LEVEL 0</text>
+  <text x="155" y="86" font-family="system-ui, sans-serif" font-size="13" fill="#94a3b8">—</text>
+  <text x="175" y="86" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#94a3b8">MANUAL</text>
+  <text x="350" y="86" font-family="system-ui, sans-serif" font-size="13" fill="#64748b">You write every line</text>
+
+  <!-- Level 1 -->
+  <rect x="40" y="110" width="820" height="42" rx="6" fill="#1e293b" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="60" y="136" font-family="monospace" font-size="13" font-weight="700" fill="#3b82f6">LEVEL 1</text>
+  <text x="155" y="136" font-family="system-ui, sans-serif" font-size="13" fill="#94a3b8">—</text>
+  <text x="175" y="136" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#3b82f6">AUTOCOMPLETE</text>
+  <text x="350" y="136" font-family="system-ui, sans-serif" font-size="13" fill="#94a3b8">AI finishes your lines</text>
+  <text x="750" y="136" font-family="monospace" font-size="11" fill="#64748b" text-anchor="end">Copilot 2022</text>
+
+  <!-- Level 2 -->
+  <rect x="40" y="160" width="820" height="42" rx="6" fill="#1e293b" stroke="#6366f1" stroke-width="1.5"/>
+  <text x="60" y="186" font-family="monospace" font-size="13" font-weight="700" fill="#6366f1">LEVEL 2</text>
+  <text x="155" y="186" font-family="system-ui, sans-serif" font-size="13" fill="#94a3b8">—</text>
+  <text x="175" y="186" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#6366f1">CONVERSATION</text>
+  <text x="350" y="186" font-family="system-ui, sans-serif" font-size="13" fill="#94a3b8">AI generates from dialogue</text>
+  <text x="750" y="186" font-family="monospace" font-size="11" fill="#64748b" text-anchor="end">Copilot Chat 2023</text>
+
+  <!-- Level 3 -->
+  <rect x="40" y="210" width="820" height="42" rx="6" fill="#1e293b" stroke="#8b5cf6" stroke-width="1.5"/>
+  <text x="60" y="236" font-family="monospace" font-size="13" font-weight="700" fill="#8b5cf6">LEVEL 3</text>
+  <text x="155" y="236" font-family="system-ui, sans-serif" font-size="13" fill="#94a3b8">—</text>
+  <text x="175" y="236" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#8b5cf6">PLANNING</text>
+  <text x="350" y="236" font-family="system-ui, sans-serif" font-size="13" fill="#94a3b8">AI plans and drafts changes</text>
+  <text x="750" y="236" font-family="monospace" font-size="11" fill="#64748b" text-anchor="end">Workspace 2024</text>
+
+  <!-- Level 4 -->
+  <rect x="40" y="260" width="820" height="42" rx="6" fill="#1e293b" stroke="#10b981" stroke-width="1.5"/>
+  <text x="60" y="286" font-family="monospace" font-size="13" font-weight="700" fill="#10b981">LEVEL 4</text>
+  <text x="155" y="286" font-family="system-ui, sans-serif" font-size="13" fill="#94a3b8">—</text>
+  <text x="175" y="286" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#10b981">DELEGATION</text>
+  <text x="350" y="286" font-family="system-ui, sans-serif" font-size="13" fill="#94a3b8">AI executes autonomously</text>
+  <text x="750" y="286" font-family="monospace" font-size="11" fill="#64748b" text-anchor="end">Codex 2025</text>
+
+  <!-- Level 5 -->
+  <rect x="40" y="310" width="820" height="42" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="6,3"/>
+  <text x="60" y="336" font-family="monospace" font-size="13" font-weight="700" fill="#f59e0b">LEVEL 5</text>
+  <text x="155" y="336" font-family="system-ui, sans-serif" font-size="13" fill="#94a3b8">—</text>
+  <text x="175" y="336" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#f59e0b">ORCHESTRATION</text>
+  <text x="350" y="336" font-family="system-ui, sans-serif" font-size="13" fill="#94a3b8">AI manages other AI agents</text>
+  <text x="750" y="336" font-family="monospace" font-size="11" fill="#64748b" text-anchor="end">Emerging</text>
+
+  <!-- Footer -->
+  <text x="830" y="370" font-family="system-ui, sans-serif" font-size="10" fill="#334155" text-anchor="end">Cobus Greyling</text>
+</svg>

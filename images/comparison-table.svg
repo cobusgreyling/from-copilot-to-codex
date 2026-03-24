@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 950 420">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a"/>
+      <stop offset="100%" style="stop-color:#1e293b"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="950" height="420" rx="12" fill="url(#bg)"/>
+
+  <text x="475" y="38" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="700" fill="#f8fafc" text-anchor="middle">FROM COPILOT TO CODEX</text>
+
+  <!-- Column headers -->
+  <g transform="translate(0, 55)">
+    <rect x="30" y="0" width="120" height="36" rx="4" fill="#0f172a"/>
+    <text x="90" y="23" font-family="system-ui, sans-serif" font-size="12" fill="#64748b" text-anchor="middle"></text>
+
+    <rect x="160" y="0" width="170" height="36" rx="4" fill="#10b981" fill-opacity="0.12" stroke="#10b981" stroke-width="1"/>
+    <text x="245" y="23" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#10b981" text-anchor="middle">Codex</text>
+
+    <rect x="340" y="0" width="170" height="36" rx="4" fill="#3b82f6" fill-opacity="0.12" stroke="#3b82f6" stroke-width="1"/>
+    <text x="425" y="23" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#3b82f6" text-anchor="middle">Copilot Agent</text>
+
+    <rect x="520" y="0" width="170" height="36" rx="4" fill="#f59e0b" fill-opacity="0.12" stroke="#f59e0b" stroke-width="1"/>
+    <text x="605" y="23" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#f59e0b" text-anchor="middle">Claude Code</text>
+
+    <rect x="700" y="0" width="170" height="36" rx="4" fill="#8b5cf6" fill-opacity="0.12" stroke="#8b5cf6" stroke-width="1"/>
+    <text x="785" y="23" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#8b5cf6" text-anchor="middle">Gemini CLI</text>
+  </g>
+
+  <!-- Rows -->
+  <!-- Interface -->
+  <g transform="translate(0, 105)">
+    <rect x="30" y="0" width="840" height="34" rx="4" fill="#1e293b" opacity="0.5"/>
+    <text x="90" y="22" font-family="system-ui, sans-serif" font-size="12" fill="#64748b" text-anchor="middle">Interface</text>
+    <text x="245" y="22" font-family="system-ui, sans-serif" font-size="12" fill="#e2e8f0" text-anchor="middle">Web / API</text>
+    <text x="425" y="22" font-family="system-ui, sans-serif" font-size="12" fill="#e2e8f0" text-anchor="middle">IDE + GitHub</text>
+    <text x="605" y="22" font-family="system-ui, sans-serif" font-size="12" fill="#e2e8f0" text-anchor="middle">Terminal</text>
+    <text x="785" y="22" font-family="system-ui, sans-serif" font-size="12" fill="#e2e8f0" text-anchor="middle">Terminal</text>
+  </g>
+
+  <!-- Execution -->
+  <g transform="translate(0, 145)">
+    <text x="90" y="22" font-family="system-ui, sans-serif" font-size="12" fill="#64748b" text-anchor="middle">Execution</text>
+    <text x="245" y="22" font-family="system-ui, sans-serif" font-size="12" fill="#e2e8f0" text-anchor="middle">Cloud sandbox</text>
+    <text x="425" y="22" font-family="system-ui, sans-serif" font-size="12" fill="#e2e8f0" text-anchor="middle">GitHub cloud</text>
+    <text x="605" y="22" font-family="system-ui, sans-serif" font-size="12" fill="#e2e8f0" text-anchor="middle">Local</text>
+    <text x="785" y="22" font-family="system-ui, sans-serif" font-size="12" fill="#e2e8f0" text-anchor="middle">Local</text>
+  </g>
+
+  <!-- Mode -->
+  <g transform="translate(0, 179)">
+    <rect x="30" y="0" width="840" height="34" rx="4" fill="#1e293b" opacity="0.5"/>
+    <text x="90" y="22" font-family="system-ui, sans-serif" font-size="12" fill="#64748b" text-anchor="middle">Mode</text>
+    <text x="245" y="22" font-family="system-ui, sans-serif" font-size="12" fill="#e2e8f0" text-anchor="middle">Async</text>
+    <text x="425" y="22" font-family="system-ui, sans-serif" font-size="12" fill="#e2e8f0" text-anchor="middle">Async</text>
+    <text x="605" y="22" font-family="system-ui, sans-serif" font-size="12" fill="#e2e8f0" text-anchor="middle">Interactive</text>
+    <text x="785" y="22" font-family="system-ui, sans-serif" font-size="12" fill="#e2e8f0" text-anchor="middle">Interactive</text>
+  </g>
+
+  <!-- Model -->
+  <g transform="translate(0, 219)">
+    <text x="90" y="22" font-family="system-ui, sans-serif" font-size="12" fill="#64748b" text-anchor="middle">Model</text>
+    <text x="245" y="22" font-family="monospace" font-size="11" fill="#e2e8f0" text-anchor="middle">codex-1 (o3)</text>
+    <text x="425" y="22" font-family="monospace" font-size="11" fill="#e2e8f0" text-anchor="middle">GPT-4o+</text>
+    <text x="605" y="22" font-family="monospace" font-size="11" fill="#e2e8f0" text-anchor="middle">Claude 4.x</text>
+    <text x="785" y="22" font-family="monospace" font-size="11" fill="#e2e8f0" text-anchor="middle">Gemini 2.5</text>
+  </g>
+
+  <!-- Context -->
+  <g transform="translate(0, 253)">
+    <rect x="30" y="0" width="840" height="34" rx="4" fill="#1e293b" opacity="0.5"/>
+    <text x="90" y="22" font-family="system-ui, sans-serif" font-size="12" fill="#64748b" text-anchor="middle">Context</text>
+    <text x="245" y="22" font-family="system-ui, sans-serif" font-size="12" fill="#e2e8f0" text-anchor="middle">Repo snapshot</text>
+    <text x="425" y="22" font-family="system-ui, sans-serif" font-size="12" fill="#e2e8f0" text-anchor="middle">Repo + GitHub</text>
+    <text x="605" y="22" font-family="system-ui, sans-serif" font-size="12" fill="#e2e8f0" text-anchor="middle">Full system</text>
+    <text x="785" y="22" font-family="system-ui, sans-serif" font-size="12" fill="#e2e8f0" text-anchor="middle">1M tokens</text>
+  </g>
+
+  <!-- Internet -->
+  <g transform="translate(0, 293)">
+    <text x="90" y="22" font-family="system-ui, sans-serif" font-size="12" fill="#64748b" text-anchor="middle">Internet</text>
+    <text x="245" y="22" font-family="system-ui, sans-serif" font-size="12" fill="#ef4444" text-anchor="middle">Disabled</text>
+    <text x="425" y="22" font-family="system-ui, sans-serif" font-size="12" fill="#f59e0b" text-anchor="middle">Controlled</text>
+    <text x="605" y="22" font-family="system-ui, sans-serif" font-size="12" fill="#10b981" text-anchor="middle">Full access</text>
+    <text x="785" y="22" font-family="system-ui, sans-serif" font-size="12" fill="#10b981" text-anchor="middle">Full access</text>
+  </g>
+
+  <!-- Output -->
+  <g transform="translate(0, 327)">
+    <rect x="30" y="0" width="840" height="34" rx="4" fill="#1e293b" opacity="0.5"/>
+    <text x="90" y="22" font-family="system-ui, sans-serif" font-size="12" fill="#64748b" text-anchor="middle">Output</text>
+    <text x="245" y="22" font-family="system-ui, sans-serif" font-size="12" fill="#e2e8f0" text-anchor="middle">PR + logs</text>
+    <text x="425" y="22" font-family="system-ui, sans-serif" font-size="12" fill="#e2e8f0" text-anchor="middle">Draft PR</text>
+    <text x="605" y="22" font-family="system-ui, sans-serif" font-size="12" fill="#e2e8f0" text-anchor="middle">Direct edits</text>
+    <text x="785" y="22" font-family="system-ui, sans-serif" font-size="12" fill="#e2e8f0" text-anchor="middle">Direct edits</text>
+  </g>
+
+  <!-- Open Source -->
+  <g transform="translate(0, 367)">
+    <text x="90" y="22" font-family="system-ui, sans-serif" font-size="12" fill="#64748b" text-anchor="middle">Open Source</text>
+    <text x="245" y="22" font-family="system-ui, sans-serif" font-size="12" fill="#ef4444" text-anchor="middle">No</text>
+    <text x="425" y="22" font-family="system-ui, sans-serif" font-size="12" fill="#ef4444" text-anchor="middle">No</text>
+    <text x="605" y="22" font-family="system-ui, sans-serif" font-size="12" fill="#ef4444" text-anchor="middle">No</text>
+    <text x="785" y="22" font-family="system-ui, sans-serif" font-size="12" fill="#10b981" text-anchor="middle">Yes</text>
+  </g>
+
+  <!-- Footer -->
+  <text x="900" y="410" font-family="system-ui, sans-serif" font-size="10" fill="#334155" text-anchor="end">Cobus Greyling</text>
+</svg>
